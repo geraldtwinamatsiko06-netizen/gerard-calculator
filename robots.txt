@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geraldtwinamatsiko06-netizen.github.io/gerald-calculator/sitemap.xml

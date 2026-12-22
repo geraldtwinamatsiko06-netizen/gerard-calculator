@@ -1,31 +1,37 @@
-# CalcPro SC-500 PWA
+CALCPRO SC-500 — PWA + GOOGLE SEARCH SETUP
 
-## Project files
-- `index.html` — calculator interface and calculation engine
-- `manifest.webmanifest` — installable app metadata
-- `sw.js` — offline service worker and cache
-- `icons/` — app icons
+PROJECT FILES
+- index.html: calculator, SEO metadata and structured data
+- manifest.webmanifest: installable app metadata
+- sw.js: offline service worker
+- robots.txt: tells search crawlers they may crawl the site and points to the sitemap
+- sitemap.xml: lists the public calculator homepage for search engines
+- icons/: app icons
 
-## Run locally
-A PWA must be served from `localhost` or a secure HTTPS website. Opening `index.html` directly with `file://` will not enable installation or service-worker offline support.
+UPLOAD TO GITHUB PAGES
+1. Extract this ZIP.
+2. Open the existing gerald-calculator GitHub repository.
+3. Upload/replace the project files in the folder that GitHub Pages publishes.
+4. Keep index.html, manifest.webmanifest, sw.js, robots.txt, sitemap.xml and the icons folder together at the published site root.
+5. Commit the changes and wait for GitHub Pages to deploy.
 
-### Easiest option: Visual Studio Code
-1. Extract the ZIP.
-2. Open the `calcpro_sc500_pwa` folder in Visual Studio Code.
-3. Install the **Live Server** extension if it is not already installed.
-4. Right-click `index.html` and choose **Open with Live Server**.
-5. Visit the local address shown (usually `http://127.0.0.1:5500`).
+CHECK THESE LIVE ADDRESSES AFTER DEPLOYMENT
+Homepage: https://geraldtwinamatsiko06-netizen.github.io/gerald-calculator/
+Robots:   https://geraldtwinamatsiko06-netizen.github.io/gerald-calculator/robots.txt
+Sitemap:  https://geraldtwinamatsiko06-netizen.github.io/gerald-calculator/sitemap.xml
 
-## Publish for installation on phones and other computers
-1. Upload the entire contents of this folder to a static web host that provides HTTPS.
-2. Keep the folder structure unchanged. `index.html`, `manifest.webmanifest`, `sw.js`, and `icons/` must be at the same site root.
-3. Open the HTTPS website on the target device.
-4. Android/desktop Chromium browsers: use the browser's **Install app** option or the in-app Install button when it appears.
-5. iPhone/iPad: open the HTTPS site in Safari, tap **Share**, then **Add to Home Screen**.
+SUBMIT TO GOOGLE
+1. Open https://search.google.com/search-console
+2. Add a URL-prefix property using exactly:
+   https://geraldtwinamatsiko06-netizen.github.io/gerald-calculator/
+3. Verify ownership using one of Google's offered methods. If using the HTML meta-tag method, add Google's exact verification meta tag inside the <head> of index.html, then commit and verify.
+4. In URL Inspection, inspect the homepage, run Test Live URL, then select Request Indexing.
+5. Open Sitemaps and submit: sitemap.xml
+6. Later, check the Page Indexing report and search Google for: site:geraldtwinamatsiko06-netizen.github.io/gerald-calculator
 
-## Important notes
-- Calculation history, memory, theme, angle mode, and previous answer are stored in the browser's local storage on that device.
-- This data does not automatically sync between devices. Clearing browser/site data may erase it.
-- Offline use becomes available after the app has been opened online once and the service worker has completed installation.
-- Use HTTPS for public hosting. Service workers do not work from an ordinary `file://` path.
-- This is a PWA, not an APK or Windows EXE installer. It installs through a supported browser.
+IMPORTANT
+- Upload all files to the published GitHub Pages root, not merely to a folder that is not being published.
+- Google indexing is not immediate and submitting a sitemap or requesting indexing does not guarantee that Google will index or rank the site. It can take days or weeks.
+- Search results and ranking are controlled by Google Search, not by the Chrome browser.
+- The SEO additions do not replace or intentionally change calculator operations, saved history, memory, theme, angle mode, installation or offline functionality.
+- This is a PWA, not an APK or Windows EXE.
