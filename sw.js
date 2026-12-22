@@ -3,9 +3,9 @@ const APP_FILES = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png"
+  "./icons/icon-192.jpg",
+  "./icons/icon-512.jpg",
+  "./icons/icon-maskable-512.jpg"
 ];
 
 self.addEventListener("install", event => {
